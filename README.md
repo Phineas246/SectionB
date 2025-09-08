@@ -1,0 +1,2 @@
+# SectionB
+Inheritance
